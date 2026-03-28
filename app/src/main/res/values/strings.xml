@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TestApp</string>
+    <string name="hello_world_waleedoooo_in_first_app">Hello World! Waleedoooo in first app</string>
+    <string name="enter_name">enter name</string>
+    <string name="show_name">show name</string>
+    <string-array name="arrItem">
+        <item>Java</item>
+        <item>C#</item>
+        <item>python</item>
+        <item>PHP</item>
+    </string-array>
+</resources>
